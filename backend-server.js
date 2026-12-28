@@ -32,6 +32,10 @@ app.get('/balance',(req,res)=>{
     res.json({
         balance:balance
     });
+    {
+        ADMIN_USERNAME=your_admin_username
+ADMIN_PASSWORD=your_Admin01_password
+SESSION_SECRET=your_long_random_secret
 });
 
 app.post('/transfer',(req,res)=>{
