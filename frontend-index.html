@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Pilgrim Bank Plc</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Global Pilgrim Bank Plc</h1>
+<p>Frontend connected to Node.js backend API</p>
+</header>
+
+<section class="card">
+<h2>Customer Login</h2>
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</section>
+
+<section class="card">
+<h2>Transfer Money</h2>
+<input type="text" id="receiver" placeholder="Receiver">
+<input type="number" id="amount" placeholder="Amount">
+<button onclick="transfer()">Send Transfer</button>
+</section>
+
+<section class="card">
+<h2>Account Balance</h2>
+<div id="balance">$0.00</div>
+<button onclick="loadBalance()">Refresh Balance</button>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
