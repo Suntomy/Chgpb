@@ -6,6 +6,14 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+# Copy this file to .env and set your own strong private values.
+ADMIN_USERNAME=change-this-admin-name
+ADMIN_PASSWORD=use-a-unique-password-at-least-14-characters
+SESSION_SECRET=replace-with-at-least-32-random-characters
+HOST=127.0.0.1
+PORT=3000
+
+
 let balance = 25000;
 
 app.get('/', (req,res)=>{
@@ -32,10 +40,6 @@ app.get('/balance',(req,res)=>{
     res.json({
         balance:balance
     });
-    {
-        ADMIN_USERNAME=your_admin_username
-ADMIN_PASSWORD=your_Admin01_password
-SESSION_SECRET=your_long_random_secret
 });
 
 app.post('/transfer',(req,res)=>{
